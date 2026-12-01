@@ -1,0 +1,6 @@
+{
+  "name": "Gujarati Government Form Generator - PMAY-G",
+  "description": "Professional Gujarati Government Document Form Generator Website for Pradhan Mantri Awas Yojana Gramin (PMAY-G) Installment Applications, Construction Reports, and Completion Certificates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
